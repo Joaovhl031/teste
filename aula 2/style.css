@@ -1,0 +1,51 @@
+/* body {
+    background-color: rgb(0, 0, 200);
+    background-position: top left;
+    background-repeat: repeat-x;
+} */
+
+p {
+    color: rgb(24, 20, 41);
+    text-align: justify;
+    text-transform: capitalize;
+}
+
+h1 {
+    font-family: verdana, arial, sans-serif;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: bold;
+    font-variant: small-caps;
+}
+
+p {
+    border-color: rgb(60, 60, 60);
+    border-style: inset;
+    border-width: thin;
+}
+
+p {
+    border-right-color: rgb(60, 60, 60);
+    border-right-style: ridge;
+    border-right-width: medium;
+    border bottom-color: rgb(60, 60, 60);
+    border bottom-style: ridge;
+    border-bottom-width: thick;
+}
+
+p {
+    outline-color: rgb(255, 0, 0);
+    outline-style: solid;
+    outline-width: thin;
+}
+
+p {
+    margin: 20px;
+}
+
+h1 {
+    border-color: rgb(255, 0, 0);
+    border-style: solid;
+    border-width: thin;
+    padding: 15px;
+}
